@@ -1,0 +1,20 @@
+/ {
+    aliases {
+        blue-btn = &buttons_1;
+    };
+
+    custom-buttons {
+        buttons_1: custom-buttons_1 {
+            compatible = "custom,buttons";
+            pin = <&B1>;
+        };
+    };
+    
+    gpio-keys {
+        compatible = "gpio-keys";
+
+        B1: gpioa0 {
+            gpios = <&gpioa 0 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+        };
+    };
+};
